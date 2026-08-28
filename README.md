@@ -8,7 +8,7 @@ and Insurance**, and 2 years specialising in **Azure Data Engineering and
 Databricks**.
 
 I now focus on migrating and modernising legacy Mainframe systems
-(COBOL, JCL, DB2, VSAM, CICS) into cloud-native Lakehouse platforms on Azure —
+(COBOL, JCL, DB2, VSAM, CICS) into cloud-native Lakehouse platforms on Azure
 combining deep domain knowledge of financial data with modern data
 engineering and architecture practices.
 
